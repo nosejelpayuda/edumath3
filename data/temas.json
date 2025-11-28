@@ -1,0 +1,113 @@
+[
+  {
+    "id": "triangulos",
+    "tema": "Triángulos",
+    "categoria": "Geometría Básica",
+    "descripcion": "Figuras geométricas que tienen tres lados y tres ángulos. Clasificación por lados y ángulos.",
+    "formulas": [
+      "Área = (base × altura) / 2",
+      "Suma de ángulos interiores = 180°"
+    ],
+    "imagen": "triangulos.png",
+    "palabras_clave": [
+      "triangulo",
+      "triángulo",
+      "triángulos",
+      "geometria",
+      "area",
+      "perimetro"
+    ]
+  },
+  {
+    "id": "circunferencia",
+    "tema": "Circunferencia y círculo",
+    "categoria": "Geometría Básica",
+    "descripcion": "Conjunto de puntos que están a la misma distancia de un punto fijo llamado centro.",
+    "formulas": [
+      "Longitud (Perímetro) = 2 · π · r",
+      "Área = π · r²"
+    ],
+    "imagen": "circunferencia.png",
+    "palabras_clave": [
+      "circulo",
+      "circunferencia",
+      "radio",
+      "diametro",
+      "geometria"
+    ]
+  },
+  {
+    "id": "rectas_notables",
+    "tema": "Rectas notables en el triángulo",
+    "categoria": "Geometría Básica",
+    "descripcion": "Mediatrices, medianas, alturas y bisectrices y sus puntos de concurrencia.",
+    "formulas": [
+      "Baricentro: intersección de las medianas",
+      "Circuncentro: intersección de las mediatrices",
+      "Ortocentro: intersección de las alturas",
+      "Incentro: intersección de las bisectrices"
+    ],
+    "imagen": "rectas_notables.png",
+    "palabras_clave": [
+      "mediatriz",
+      "mediana",
+      "altura",
+      "bisectriz",
+      "triangulo",
+      "geometria"
+    ]
+  },
+  {
+    "id": "teorema_pitagoras",
+    "tema": "Teorema de Pitágoras",
+    "categoria": "Geometría",
+    "descripcion": "Relación fundamental en un triángulo rectángulo. El cuadrado de la hipotenusa es igual a la suma de los cuadrados de los catetos.",
+    "formulas": [
+      "a² + b² = c²"
+    ],
+    "imagen": "teorema_pitagoras.png",
+    "palabras_clave": [
+      "pitagoras",
+      "teorema",
+      "triangulo rectangulo",
+      "cateto",
+      "hipotenusa"
+    ]
+  },
+  {
+    "id": "ecuacion_recta",
+    "tema": "Ecuación de la Recta",
+    "categoria": "Geometría Analítica",
+    "descripcion": "Expresión que representa todos los puntos de una línea recta en el plano cartesiano, usando pendiente e intercepto.",
+    "formulas": [
+      "Forma Pendiente-Intercepto: y = mx + b",
+      "Fórmula de la Pendiente: m = (y₂ - y₁) / (x₂ - x₁)"
+    ],
+    "imagen": "ecuacion_recta.png",
+    "palabras_clave": [
+      "recta",
+      "pendiente",
+      "intercepto",
+      "geometria analitica",
+      "funcion lineal"
+    ]
+  },
+  {
+    "id": "limites_funciones",
+    "tema": "Límites de Funciones",
+    "categoria": "Cálculo",
+    "descripcion": "Concepto central del cálculo que describe el valor al que se 'acerca' una función a medida que su entrada se acerca a algún valor.",
+    "formulas": [
+      "Límite general: $$\\lim_{x \\to a} f(x) = L$$",
+      "Límite de un cociente: $$\\lim_{x \\to a} \\frac{f(x)}{g(x)} = \\frac{L}{M}, M \\ne 0$$"
+    ],
+    "imagen": "limites_funciones.png",
+    "palabras_clave": [
+      "limite",
+      "calculo",
+      "derivada",
+      "funcion",
+      "infinito"
+    ]
+  }
+]

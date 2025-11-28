@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EduMath Explorer - Buscar temas</title>
+  <link rel="stylesheet" href="style.css" /> 
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav-wrap">
+      <div class="brand">📚 EduMath Explorer</div>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="search.html" class="nav-link active">Buscar temas</a>
+        <a href="recursos.html" class="nav-link">Recursos visuales</a>
+        <a href="quiz.html" class="nav-link">¡Minijuego!</a> 
+        <a href="about.html" class="nav-link">Sobre el autor</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap main">
+    <section>
+      <h1>Buscar temas de matemáticas</h1>
+      <p class="lead">
+        Escribe una palabra clave como <strong>“triángulos”</strong>, <strong>“circunferencia”</strong> o <strong>“rectas”</strong>.
+      </p>
+
+      <div class="searchbar">
+        <input id="q" type="search" placeholder="Ej: triángulos, circunferencia, ángulos..." autocomplete="off" />
+        <button id="btnClear" aria-label="Limpiar búsqueda">✕</button>
+      </div>
+      <p id="info" class="muted small">No se muestran resultados hasta que escribas algo.</p>
+
+      <div class="meta-row">
+        <span id="count" class="muted">Escribe para buscar…</span>
+      </div>
+
+      <section id="results" class="cards-list">
+        </section>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-wrap">
+      <small>Busqueda educativa · Datos desde data/temas.json</small>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

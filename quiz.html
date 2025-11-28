@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EduMath Explorer - Quiz Interactivo</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav-wrap">
+      <div class="brand">📚 EduMath Explorer</div>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="search.html" class="nav-link">Buscar temas</a>
+        <a href="recursos.html" class="nav-link">Recursos visuales</a>
+        <a href="quiz.html" class="nav-link active">¡Minijuego!</a>
+        <a href="about.html" class="nav-link">Sobre el autor</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap main">
+    <section class="card quiz-section">
+      <h1>Quiz de Geometría Interactiva 📏</h1>
+      <p class="lead">Pon a prueba tus conocimientos sobre triángulos, circunferencias y rectas notables.</p>
+
+      <div id="quiz-container">
+        <div id="quiz-start">
+          <p>Este quiz tiene **5 preguntas** rápidas.</p>
+          <button id="start-quiz-btn" class="btn-primary">Comenzar el Quiz</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-wrap">
+      <small>¡Aprender jugando es más divertido!</small>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
